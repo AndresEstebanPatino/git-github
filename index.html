@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Interactiva Git — Somos F5</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body class="light-mode">
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo-flex">
+                    <span class="logo">Somos F5</span>
+                    <button id="theme-toggle" class="theme-btn" title="Cambiar tema">
+                        <i data-lucide="moon" class="icon-moon"></i>
+                        <i data-lucide="sun" class="icon-sun"></i>
+                    </button>
+                </div>
+                <span class="tagline">Bootcamp IA Inclusion</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-link active" data-module="1">
+                    <i data-lucide="monitor" class="icon"></i>
+                    <span>Git Local</span>
+                </a>
+                <a href="#" class="nav-link" data-module="2">
+                    <i data-lucide="cloud" class="icon"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="#" class="nav-link" data-module="3">
+                    <i data-lucide="git-branch" class="icon"></i>
+                    <span>Colaboración</span>
+                </a>
+                <a href="#" class="nav-link" data-module="4">
+                    <i data-lucide="book-open" class="icon"></i>
+                    <span>Referencia</span>
+                </a>
+            </nav>
+
+            <div class="overall-progress">
+                <div class="progress-info">
+                    <span>PROGRESO TOTAL</span>
+                    <span id="total-percent">0%</span>
+                </div>
+                <div class="progress-track">
+                    <div id="total-progress-bar" class="progress-bar"></div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div id="module-content" class="fade-in">
+                <!-- Content will be injected by JavaScript -->
+                <div class="loader">
+                    <div class="spinner"></div>
+                    <p>Cargando guía interactiva...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation (only visible via CSS on mobile) -->
+    <nav class="mobile-nav">
+        <a href="#" class="mobile-link active" data-module="1"><i data-lucide="monitor"></i></a>
+        <a href="#" class="mobile-link" data-module="2"><i data-lucide="cloud"></i></a>
+        <a href="#" class="mobile-link" data-module="3"><i data-lucide="git-branch"></i></a>
+        <a href="#" class="mobile-link" data-module="4"><i data-lucide="book-open"></i></a>
+    </nav>
+
+    <footer>
+        <p>&copy; 2024 Fundación Somos F5 · Sistema de Diseño v2.0 Premium</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        // Initial setup
+        lucide.createIcons();
+    </script>
+</body>
+</html>
